@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Simulation de sécurité</title>
+</head>
+<body style="font-family:Arial;text-align:center;padding:20px">
+
+<h2>⚠️ Simulation de sécurité</h2>
+
+<p style="color:red;font-weight:bold">
+EXEMPLE FICTIF — PAS UN MESSAGE FACEBOOK
+</p>
+
+<h3>Alerte de sécurité</h3>
+
+<p>
+Ceci est un exemple pédagogique
+pour apprendre à reconnaître
+les messages suspects.
+</p>
+
+<p>Ne partage jamais ton mot de passe
+ni ton code de vérification.</p>
+
+</body>
+</html>
